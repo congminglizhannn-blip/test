@@ -1,0 +1,535 @@
+/* ==========================================================================
+   home.css —— 首页专属：封面 / 工具栏 / 画廊网格 / 卡片 / 骨架屏
+   ========================================================================== */
+
+/* ---------- 封面 ---------- */
+.cover {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: calc(var(--nav-h) + 2rem) clamp(1.25rem, 4vw, 3rem) 5.5rem;
+}
+
+.cover-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        radial-gradient(58% 44% at 76% 12%, rgba(217, 158, 43, 0.2), transparent 70%),
+        radial-gradient(52% 60% at 8% 92%, rgba(46, 107, 71, 0.4), transparent 72%),
+        linear-gradient(158deg, #0d1f14 0%, #15301e 52%, #0a1810 100%);
+}
+
+.cover-ridge {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 200px;
+}
+
+.cover-inner {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: clamp(2.2rem, 5vw, 4.5rem);
+    align-items: center;
+}
+
+.cover-title {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(2.5rem, 5.6vw, 4.3rem);
+    line-height: 1.24;
+    color: #f2f0e3;
+    letter-spacing: 1px;
+    margin-bottom: 1.3rem;
+}
+
+.cover-title .accent {
+    position: relative;
+    color: var(--sun);
+    z-index: 1;
+}
+
+.cover-title .accent::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0.04em;
+    width: 100%;
+    height: 0.16em;
+    background: rgba(217, 158, 43, 0.25);
+    border-radius: 4px;
+    z-index: -1;
+}
+
+.cover-desc {
+    color: #c6d8c8;
+    font-size: 1.02rem;
+    line-height: 2;
+    max-width: 44ch;
+    margin-bottom: 1.7rem;
+    font-weight: 300;
+}
+
+.cover-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 2.3rem;
+}
+
+.meta-chip {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: rgba(242, 240, 227, 0.8);
+    border: 1px solid rgba(242, 240, 227, 0.24);
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(14, 32, 21, 0.25);
+    transition: 0.3s var(--ease);
+}
+
+.meta-chip:hover {
+    border-color: var(--sun);
+    color: var(--sun);
+    transform: translateY(-2px);
+}
+
+.cover-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    flex-wrap: wrap;
+}
+
+.cover-visual {
+    position: relative;
+}
+
+.cover-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 44px 90px rgba(0, 0, 0, 0.5);
+}
+
+.cover-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    box-shadow: inset 0 0 0 1px rgba(242, 240, 227, 0.14);
+    pointer-events: none;
+    z-index: 3;
+}
+
+.cover-frame img {
+    width: 100%;
+    height: clamp(300px, 54vh, 540px);
+    object-fit: cover;
+}
+
+.vol-tag {
+    position: absolute;
+    top: -16px;
+    right: -12px;
+    z-index: 4;
+    background: var(--sun);
+    color: var(--pine);
+    font-family: var(--mono);
+    font-weight: 600;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transform: rotate(5deg);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+}
+
+/* 向下探索的指示 */
+.cover-cue {
+    position: absolute;
+    right: clamp(1.25rem, 4vw, 3rem);
+    bottom: 2rem;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: rgba(242, 240, 227, 0.65);
+}
+
+.cue-text {
+    writing-mode: vertical-rl;
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 4px;
+}
+
+.cue-line {
+    position: relative;
+    width: 1px;
+    height: 64px;
+    background: rgba(242, 240, 227, 0.22);
+    overflow: hidden;
+}
+
+.cue-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -45%;
+    width: 100%;
+    height: 45%;
+    background: var(--sun);
+    animation: cueSlide 2.1s var(--ease) infinite;
+}
+
+@keyframes cueSlide {
+    0% { top: -45%; }
+    100% { top: 110%; }
+}
+
+/* ---------- 画廊工具栏（吸顶） ---------- */
+.toolbar {
+    position: sticky;
+    top: var(--nav-h);
+    z-index: 100;
+    background: rgba(242, 240, 227, 0.88);
+    backdrop-filter: blur(12px);
+    border-block: 1px solid var(--line);
+}
+
+.toolbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 1rem clamp(1.25rem, 4vw, 3rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.toolbar-title {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.t-index {
+    font-family: var(--mono);
+    color: var(--sun);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    background: rgba(217, 158, 43, 0.14);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.toolbar-title h2 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 1.55rem;
+    color: var(--pine);
+    letter-spacing: 2px;
+}
+
+.t-count {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    color: #f2f0e3;
+    background: var(--fern);
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+.t-count.bump {
+    animation: bump 0.4s var(--ease);
+}
+
+@keyframes bump {
+    40% { transform: scale(1.18); }
+}
+
+.toolbar-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+/* ---------- 画廊网格 ---------- */
+.gallery {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 2.6rem clamp(1.25rem, 4vw, 3rem) 4.5rem;
+}
+
+.gallery-section {
+    scroll-margin-top: calc(var(--nav-h) + 8px);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
+    gap: 1.9rem;
+    transition: opacity 0.32s var(--ease);
+}
+
+.gallery-grid.fading {
+    opacity: 0;
+}
+
+/* ---------- 照片卡片 ---------- */
+.photo-card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+    will-change: transform;
+    animation: cardIn 0.6s var(--ease) both;
+    animation-delay: calc(var(--i, 0) * 55ms);
+}
+
+@keyframes cardIn {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+}
+
+.photo-card:hover {
+    box-shadow: var(--shadow-lift);
+}
+
+.photo-card:focus-visible {
+    outline: 3px solid var(--sun);
+    outline-offset: 3px;
+}
+
+.card-image-wrap {
+    position: relative;
+    height: 225px;
+    overflow: hidden;
+    background: var(--paper-deep);
+}
+
+.card-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s var(--ease);
+}
+
+.photo-card:hover .card-image-wrap img {
+    transform: scale(1.07);
+}
+
+.card-index {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 2px;
+    color: #f2f0e3;
+    background: rgba(14, 32, 21, 0.55);
+    backdrop-filter: blur(4px);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 1.15rem 1.3rem 1.35rem;
+}
+
+.card-body h3 {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 1.16rem;
+    color: var(--ink);
+    margin-bottom: 0.35rem;
+    display: inline-block;
+    position: relative;
+}
+
+.card-body h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 2px;
+    background: var(--sun);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s var(--ease);
+}
+
+.photo-card:hover .card-body h3::after {
+    transform: scaleX(1);
+}
+
+.card-body p {
+    color: var(--ink-soft);
+    font-size: 0.88rem;
+    line-height: 1.65;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: 0.85rem;
+}
+
+.card-date {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.5px;
+    color: var(--ink-faint);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.card-date svg {
+    width: 13px;
+    height: 13px;
+    flex: none;
+}
+
+.card-author {
+    font-size: 0.72rem;
+    color: var(--fern);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 45%;
+}
+
+/* ---------- 列表视图 ---------- */
+.gallery-grid.is-list {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.gallery-grid.is-list .photo-card {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+.gallery-grid.is-list .card-image-wrap {
+    height: 100%;
+    min-height: 150px;
+}
+
+.gallery-grid.is-list .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ---------- 骨架屏 ---------- */
+.skel-card {
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    overflow: hidden;
+}
+
+.skel-img {
+    height: 225px;
+}
+
+.skel-body {
+    padding: 1.15rem 1.3rem 1.5rem;
+    display: grid;
+    gap: 0.7rem;
+}
+
+.skel-img,
+.skel-line {
+    background: linear-gradient(100deg, var(--paper-deep) 40%, #f7f5e9 50%, var(--paper-deep) 60%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s linear infinite;
+}
+
+.skel-line {
+    height: 13px;
+    border-radius: 7px;
+}
+
+.skel-line.w60 { width: 60%; }
+.skel-line.w90 { width: 90%; }
+.skel-line.w40 { width: 40%; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1020px) {
+    .cover-inner {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .cover {
+        padding-bottom: 4rem;
+    }
+
+    .cover-frame img {
+        height: clamp(260px, 44vh, 420px);
+    }
+
+    .cover-cue {
+        display: none;
+    }
+
+    .cover-desc {
+        max-width: 58ch;
+    }
+}
+
+@media (max-width: 640px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1.3rem;
+    }
+
+    .gallery-grid.is-list .photo-card {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid.is-list .card-image-wrap {
+        height: 190px;
+        min-height: 0;
+    }
+
+    .toolbar-inner {
+        justify-content: center;
+    }
+
+    .vol-tag {
+        right: 6px;
+    }
+}
