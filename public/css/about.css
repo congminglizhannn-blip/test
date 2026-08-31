@@ -1,0 +1,552 @@
+/* ==========================================================================
+   about.css —— 关于页专属：刊头 / 数据带 / 手记 / 时间线 / 胶片走马 / 行囊 / CTA
+   ========================================================================== */
+
+/* ---------- 刊头 ---------- */
+.about-masthead {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(50% 40% at 82% 10%, rgba(217, 158, 43, 0.18), transparent 70%),
+        linear-gradient(160deg, #0d1f14, #16331f 60%, #0a1810);
+    color: #f2f0e3;
+    padding: calc(var(--nav-h) + 4.5rem) clamp(1.25rem, 4vw, 3rem) 5rem;
+}
+
+.about-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.05fr 0.8fr;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+    align-items: center;
+}
+
+.about-title {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(2.3rem, 5vw, 3.7rem);
+    line-height: 1.28;
+    margin-bottom: 1.4rem;
+}
+
+.about-title .accent {
+    color: var(--sun);
+}
+
+.about-lede {
+    color: #c6d8c8;
+    font-size: 1.02rem;
+    line-height: 2.05;
+    font-weight: 300;
+    max-width: 52ch;
+}
+
+.about-lede + .about-lede {
+    margin-top: 1.1rem;
+}
+
+.about-sign {
+    margin-top: 1.9rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    color: rgba(242, 240, 227, 0.6);
+}
+
+.sign-line {
+    width: 40px;
+    height: 1px;
+    background: rgba(242, 240, 227, 0.35);
+    flex: none;
+}
+
+.about-figure {
+    position: relative;
+}
+
+.about-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
+}
+
+.about-frame img {
+    width: 100%;
+    aspect-ratio: 4 / 4.6;
+    object-fit: cover;
+}
+
+/* ---------- 数据带 ---------- */
+.stats {
+    border-block: 1px solid var(--line);
+    background: var(--card);
+}
+
+.stats-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.stat {
+    padding: 2.4rem 1.6rem;
+    border-left: 1px dashed var(--line);
+    transition: background 0.35s var(--ease);
+}
+
+.stat:first-child {
+    border-left: none;
+}
+
+.stat:hover {
+    background: rgba(217, 158, 43, 0.07);
+}
+
+.stat-num {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(2.2rem, 4vw, 3.1rem);
+    color: var(--fern-deep);
+    line-height: 1.1;
+}
+
+.stat-num .unit {
+    font-size: 0.42em;
+    font-weight: 700;
+    color: var(--sun);
+    margin-left: 5px;
+    font-family: var(--sans);
+}
+
+.stat-label {
+    margin-top: 0.55rem;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 2.5px;
+    color: var(--ink-faint);
+}
+
+/* ---------- 森林手记 ---------- */
+.manifesto {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 5.5rem clamp(1.25rem, 4vw, 3rem);
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+.mani-side {
+    position: sticky;
+    top: calc(var(--nav-h) + 2rem);
+    align-self: start;
+}
+
+.sec-index {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    color: var(--sun);
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.sec-title {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 1.9rem;
+    color: var(--pine);
+    letter-spacing: 2px;
+}
+
+.side-note {
+    margin-top: 1.3rem;
+    font-size: 0.85rem;
+    color: var(--ink-faint);
+    line-height: 1.9;
+    border-left: 2px solid var(--sun);
+    padding-left: 1rem;
+}
+
+.mani-body p {
+    font-size: 1.02rem;
+    line-height: 2.15;
+    color: var(--ink-soft);
+    margin-bottom: 1.6rem;
+    max-width: 62ch;
+}
+
+.mani-body p:first-of-type::first-letter {
+    font-family: var(--serif);
+    font-size: 3.1rem;
+    font-weight: 900;
+    color: var(--fern);
+    float: left;
+    line-height: 1;
+    padding: 0.35rem 0.8rem 0.2rem 0;
+}
+
+.pull-quote {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+    color: var(--pine);
+    line-height: 1.75;
+    border-left: 4px solid var(--sun);
+    padding: 0.4rem 0 0.4rem 1.6rem;
+    margin: 2.6rem 0;
+    max-width: 40ch;
+}
+
+.pull-quote cite {
+    display: block;
+    margin-top: 0.9rem;
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 0.72rem;
+    letter-spacing: 2px;
+    color: var(--ink-faint);
+}
+
+/* ---------- 四季时间线 ---------- */
+.timeline-sec {
+    background: var(--paper-deep);
+    border-block: 1px solid var(--line);
+    padding: 5rem clamp(1.25rem, 4vw, 3rem) 5.5rem;
+}
+
+.timeline-inner {
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+.sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.sec-head h2 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 1.9rem;
+    color: var(--pine);
+    letter-spacing: 2px;
+}
+
+.sec-head .sec-index {
+    margin-bottom: 0;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 2.4rem;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(var(--fern), rgba(46, 107, 71, 0.15));
+    border-radius: 2px;
+}
+
+.tl-item {
+    position: relative;
+    padding-bottom: 2.8rem;
+}
+
+.tl-item:last-child {
+    padding-bottom: 0.5rem;
+}
+
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -2.4rem;
+    top: 0.4rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--sun);
+    border: 3.5px solid var(--paper-deep);
+    box-shadow: 0 0 0 2px var(--fern);
+    transition: transform 0.3s var(--ease);
+}
+
+.tl-item:hover::before {
+    transform: scale(1.3);
+}
+
+.tl-date {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: var(--fern);
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.tl-item h3 {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--pine);
+    margin-bottom: 0.4rem;
+}
+
+.tl-item p {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    line-height: 1.95;
+    max-width: 56ch;
+}
+
+/* ---------- 胶片走马灯 ---------- */
+.filmstrip {
+    background: var(--pine);
+    padding: 3.6rem 0 4rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.filmstrip::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(50% 60% at 15% 0%, rgba(46, 107, 71, 0.35), transparent 70%);
+    pointer-events: none;
+}
+
+.strip-head {
+    position: relative;
+    max-width: 1240px;
+    margin: 0 auto 2rem;
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.strip-head h2 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: #f2f0e3;
+    letter-spacing: 2px;
+}
+
+.strip-head span {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: rgba(242, 240, 227, 0.5);
+    letter-spacing: 2px;
+}
+
+.marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 46s linear infinite;
+}
+
+.marquee:hover {
+    animation-play-state: paused;
+}
+
+@keyframes marquee {
+    to { transform: translateX(-50%); }
+}
+
+.film-group {
+    display: flex;
+    gap: 16px;
+    padding-right: 16px;
+    flex: none;
+}
+
+.film {
+    flex: 0 0 auto;
+}
+
+.film img {
+    width: 230px;
+    height: 154px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid rgba(242, 240, 227, 0.16);
+    transition: transform 0.45s var(--ease), filter 0.45s var(--ease);
+    filter: saturate(0.85) brightness(0.92);
+}
+
+.film:hover img {
+    transform: translateY(-8px) scale(1.03);
+    filter: none;
+}
+
+.film figcaption {
+    margin-top: 0.6rem;
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 2px;
+    color: rgba(242, 240, 227, 0.55);
+}
+
+/* ---------- 行囊清单 ---------- */
+.gear-sec {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 5rem clamp(1.25rem, 4vw, 3rem) 5.5rem;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: clamp(2rem, 5vw, 5rem);
+}
+
+.gear-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.4rem 3rem;
+    align-content: start;
+}
+
+.gear-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0.95rem 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    transition: 0.3s var(--ease);
+}
+
+.gear-item:hover {
+    color: var(--ink);
+    transform: translateX(6px);
+}
+
+.gear-item svg {
+    width: 18px;
+    height: 18px;
+    color: var(--fern);
+    flex: none;
+}
+
+.gear-item strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.gear-note {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 0.64rem;
+    color: var(--ink-faint);
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* ---------- CTA ---------- */
+.cta-band {
+    background:
+        radial-gradient(60% 90% at 85% 15%, rgba(217, 158, 43, 0.25), transparent 65%),
+        linear-gradient(140deg, var(--fern-deep), #16321f);
+    color: #f2f0e3;
+    padding: 4.8rem clamp(1.25rem, 4vw, 3rem);
+}
+
+.cta-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.cta-inner h2 {
+    font-family: var(--serif);
+    font-weight: 900;
+    font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+    line-height: 1.45;
+    max-width: 22ch;
+}
+
+.cta-inner p {
+    margin-top: 0.8rem;
+    color: #c6d8c8;
+    font-size: 0.95rem;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1020px) {
+    .about-inner {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .about-figure {
+        max-width: 520px;
+    }
+}
+
+@media (max-width: 900px) {
+    .stats-inner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat:nth-child(odd) {
+        border-left: none;
+    }
+
+    .stat:nth-child(-n + 2) {
+        border-bottom: 1px dashed var(--line);
+    }
+
+    .manifesto,
+    .gear-sec {
+        grid-template-columns: 1fr;
+        gap: 2.2rem;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .mani-side {
+        position: static;
+    }
+
+    .side-note {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .about-masthead {
+        padding-top: calc(var(--nav-h) + 3rem);
+        padding-bottom: 3.5rem;
+    }
+
+    .gear-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

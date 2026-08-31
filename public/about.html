@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="关于《夏日森林》摄影志 —— 从谷雨到白露，一台相机、六卷胶片和同一片山林的九个月。" />
+    <title>关于本刊 · 夏日森林摄影志</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232e6b47' d='M16 2 7.5 14h4L6 24h20l-5.5-10h4L16 2Z'/%3E%3Crect x='14.4' y='24' width='3.2' height='5' rx='1' fill='%23d99e2b'/%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet" />
+
+    <!-- 样式模块：全站共享 + 关于页专属 -->
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/about.css" />
+</head>
+<body data-page="about">
+
+    <!-- 导航栏 -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a class="logo" href="index.html" aria-label="夏日森林 · 首页">
+                <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M16 2 7.5 14h4L6 24h20l-5.5-10h4L16 2Z" fill="#2e6b47"/>
+                    <rect x="14.4" y="24" width="3.2" height="5" rx="1" fill="#d99e2b"/>
+                </svg>
+                <span class="logo-text">夏日森林<span class="logo-sub">摄影志</span></span>
+            </a>
+            <nav class="nav-links" id="navLinks" aria-label="主导航">
+                <a href="index.html" class="nav-link" data-nav="cover">首页</a>
+                <a href="index.html#gallery" class="nav-link" data-nav="gallery">画廊</a>
+                <a href="about.html" class="nav-link" data-nav="about">关于</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <main>
+        <!-- 刊头 -->
+        <section class="about-masthead">
+            <div class="fireflies" id="fireflies" aria-hidden="true"></div>
+            <div class="about-inner">
+                <div class="about-copy">
+                    <p class="kicker fx fx-1">关于本刊 <em>ABOUT THE JOURNAL</em></p>
+                    <h1 class="about-title fx fx-2">用一台相机，<br />替森林<span class="accent">记日记</span>。</h1>
+                    <p class="about-lede fx fx-3">《夏日森林》是一份独立制作的双月摄影志。第八期的全部照片，来自城市以北三小时车程的一片无人山谷——从谷雨进山搭起第一顶帐篷，到白露收起最后一卷胶片，前后整整九个月。</p>
+                    <p class="about-lede fx fx-4">这里没有摆拍，也没有滤镜。你看到的每一缕光，都是山林在那个清晨原本的样子。</p>
+                    <p class="about-sign fx fx-5"><span class="sign-line"></span>主笔 &amp; 摄影 · 林一苇</p>
+                </div>
+                <figure class="about-figure frame-gold fx fx-4">
+                    <div class="about-frame">
+                        <img class="kenburns"
+                             src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80"
+                             alt="薄雾中的森林小径，晨光从树冠间落下"
+                             onerror="this.onerror=null;this.src='https://picsum.photos/seed/forest-path/960/1150'" />
+                        <figcaption class="img-caption">
+                            <span class="caption-dot"></span>进山第一日 · 东坡营地旁的小径
+                        </figcaption>
+                    </div>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 数据带 -->
+        <section class="stats" aria-label="本期数据">
+            <div class="stats-inner">
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="128">0</span><span class="unit">帧</span></p>
+                    <p class="stat-label">本期收录</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="342">0</span><span class="unit">公里</span></p>
+                    <p class="stat-label">累计徒步</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="57">0</span><span class="unit">次</span></p>
+                    <p class="stat-label">守到的日出</p>
+                </div>
+                <div class="stat" data-reveal>
+                    <p class="stat-num"><span data-count="9">0</span><span class="unit">个月</span></p>
+                    <p class="stat-label">跟拍周期</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 森林手记 -->
+        <section class="manifesto">
+            <aside class="mani-side" data-reveal>
+                <span class="sec-index">SECTION 02</span>
+                <h2 class="sec-title">森林手记</h2>
+                <p class="side-note">以下文字节选自随行的第 42 页手记，原样誊录，未作修饰。</p>
+            </aside>
+            <div class="mani-body">
+                <p data-reveal>这片山林离城市三小时车程，却没有信号。每次进山，都像把生活调成了静音——只剩下快门声、风声，和偶尔掠过头顶的鸟鸣。第一晚扎营在溪谷，夜里帐篷外传来窸窣声，头灯一照，是三只出来散步的鼬。</p>
+                <blockquote class="pull-quote" data-reveal>
+                    「光线穿过树冠的那三秒钟，值得等上一整个清晨。」
+                    <cite>—— 拍摄手记 · 第 42 页</cite>
+                </blockquote>
+                <p data-reveal>我们坚持用胶片记录大部分画面。一卷只有 12 张，逼着你慢下来：先看，再等，最后才按下快门。数码备份当然也有，但最珍贵的那些瞬间，都留在了底片上——包括那张等了四天才等到的丁达尔光。</p>
+                <p data-reveal>这个网站是第八期摄影志的线上展厅。首页画廊里的照片按拍摄时间排列，点击任意一张，可以看到它背后的故事；「随机探索」会带你跳到山林的任意一页。</p>
+            </div>
+        </section>
+
+        <!-- 四季时间线 -->
+        <section class="timeline-sec">
+            <div class="timeline-inner">
+                <div class="sec-head" data-reveal>
+                    <span class="sec-index">SECTION 03</span>
+                    <h2>四季拍摄路线</h2>
+                </div>
+                <div class="timeline">
+                    <div class="tl-item" data-reveal>
+                        <span class="tl-date">04 / 20 · 谷雨</span>
+                        <h3>春 · 新叶初展</h3>
+                        <p>山雾最盛的季节。在东坡等到了本季第一缕丁达尔光，激动之下一次性拍完整卷胶片。</p>
+                    </div>
+                    <div class="tl-item" data-reveal>
+                        <span class="tl-date">06 / 05 · 芒种</span>
+                        <h3>夏 · 绿意最盛</h3>
+                        <p>溪谷里萤火虫开始出没。夜里第一次尝试长曝光，光点拖着尾巴，像星星落进了草丛。</p>
+                    </div>
+                    <div class="tl-item" data-reveal>
+                        <span class="tl-date">07 / 23 · 大暑</span>
+                        <h3>夏 · 林海正午</h3>
+                        <p>正午的林海像一面绿色的湖。我们只在清晨与黄昏按快门，其余时间坐在倒木上听风。</p>
+                    </div>
+                    <div class="tl-item" data-reveal>
+                        <span class="tl-date">09 / 07 · 白露</span>
+                        <h3>秋 · 第一片黄叶</h3>
+                        <p>它恰好落在镜头前。本期的最后一卷胶片在这里收尾，山谷把夏天正式交还给了秋天。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 胶片走马灯 -->
+        <section class="filmstrip" aria-label="胶片预览">
+            <div class="strip-head" data-reveal>
+                <h2>本期胶片速览</h2>
+                <span>FILM ROLL · 悬停暂停</span>
+            </div>
+            <div class="marquee" aria-hidden="true">
+                <div class="film-group">
+                    <figure class="film"><img src="https://picsum.photos/id/10/460/308" alt="" loading="lazy" /><figcaption>FR-01 翠绿林海</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/11/460/308" alt="" loading="lazy" /><figcaption>FR-02 古木参天</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/15/460/308" alt="" loading="lazy" /><figcaption>FR-03 落叶小径</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/18/460/308" alt="" loading="lazy" /><figcaption>FR-04 野花山坡</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/20/460/308" alt="" loading="lazy" /><figcaption>FR-05 岩壁青苔</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/24/460/308" alt="" loading="lazy" /><figcaption>FR-06 山谷远眺</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/30/460/308" alt="" loading="lazy" /><figcaption>FR-07 林间小木屋</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/33/460/308" alt="" loading="lazy" /><figcaption>FR-08 冰川融水</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/37/460/308" alt="" loading="lazy" /><figcaption>FR-09 森林沼泽</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/39/460/308" alt="" loading="lazy" /><figcaption>FR-10 挺拔云杉</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/42/460/308" alt="" loading="lazy" /><figcaption>FR-11 河岸林带</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/44/460/308" alt="" loading="lazy" /><figcaption>FR-12 秋色浸染</figcaption></figure>
+                </div>
+                <div class="film-group">
+                    <figure class="film"><img src="https://picsum.photos/id/10/460/308" alt="" loading="lazy" /><figcaption>FR-01 翠绿林海</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/11/460/308" alt="" loading="lazy" /><figcaption>FR-02 古木参天</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/15/460/308" alt="" loading="lazy" /><figcaption>FR-03 落叶小径</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/18/460/308" alt="" loading="lazy" /><figcaption>FR-04 野花山坡</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/20/460/308" alt="" loading="lazy" /><figcaption>FR-05 岩壁青苔</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/24/460/308" alt="" loading="lazy" /><figcaption>FR-06 山谷远眺</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/30/460/308" alt="" loading="lazy" /><figcaption>FR-07 林间小木屋</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/33/460/308" alt="" loading="lazy" /><figcaption>FR-08 冰川融水</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/37/460/308" alt="" loading="lazy" /><figcaption>FR-09 森林沼泽</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/39/460/308" alt="" loading="lazy" /><figcaption>FR-10 挺拔云杉</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/42/460/308" alt="" loading="lazy" /><figcaption>FR-11 河岸林带</figcaption></figure>
+                    <figure class="film"><img src="https://picsum.photos/id/44/460/308" alt="" loading="lazy" /><figcaption>FR-12 秋色浸染</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- 行囊清单 -->
+        <section class="gear-sec">
+            <aside class="mani-side" data-reveal>
+                <span class="sec-index">SECTION 04</span>
+                <h2 class="sec-title">行囊清单</h2>
+                <p class="side-note">九个月里被验证过的装备，一件都没有带多余。</p>
+            </aside>
+            <div class="gear-grid">
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 14h4l-3 7h14l-3-7h4L12 3Z"/></svg>
+                    <span><strong>全画幅机身</strong> × 1</span>
+                    <span class="gear-note">主力</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+                    <span><strong>35mm F1.4</strong> 定焦</span>
+                    <span class="gear-note">挂机头</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12M12 15l-5 6M12 15l5 6"/></svg>
+                    <span>碳纤维<strong>三脚架</strong></span>
+                    <span class="gear-note">长曝光必备</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M4 9h3M17 9h3"/></svg>
+                    <span><strong>120 胶卷</strong> × 6</span>
+                    <span class="gear-note">柯达金</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 4 7 7.5 7 11a7 7 0 0 1-14 0c0-3.5 3-7 7-11Z"/></svg>
+                    <span>防水<strong>冲锋衣</strong></span>
+                    <span class="gear-note">山区多雨</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
+                    <span><strong>指南针</strong> + 等高线地图</span>
+                    <span class="gear-note">无信号区</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 9h11v8a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V9ZM16 10h2a2.5 2.5 0 0 1 0 5h-2M8 5c0-1.5 1.5-1.5 1.5-3M12 5c0-1.5 1.5-1.5 1.5-3"/></svg>
+                    <span><strong>手冲咖啡壶</strong></span>
+                    <span class="gear-note">清晨必需</span>
+                </div>
+                <div class="gear-item" data-reveal>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4.5-4-8-7.5-8-11a8 8 0 0 1 16 0c0 3.5-3.5 7-8 11Z"/><path d="M12 13V7M12 7l2.5 2.5M12 7 9.5 9.5"/></svg>
+                    <span><strong>驱蚊液</strong></span>
+                    <span class="gear-note">重要 ×3</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-band">
+            <div class="cta-inner">
+                <div data-reveal>
+                    <h2>这个夏天的十二帧，都收在画廊里了。</h2>
+                    <p>胶片会褪色，但此刻的绿不会。</p>
+                </div>
+                <a class="btn btn-primary" href="index.html#gallery">
+                    回到光影集
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <p class="footer-line" data-reveal>每一片叶子，都在诉说夏天的故事。</p>
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <p class="footer-label">导航</p>
+                    <a href="index.html">首页</a>
+                    <a href="index.html#gallery">画廊 · 光影集</a>
+                    <a href="about.html">关于本刊</a>
+                </div>
+                <div class="footer-col">
+                    <p class="footer-label">影像来源</p>
+                    <p class="footer-note">Pexels · Picsum<br />感谢每一位摄影师的慷慨分享</p>
+                </div>
+                <div class="footer-col">
+                    <p class="footer-label">联络</p>
+                    <p class="footer-note">hello@summerforest.example<br />每周三 · 林间见</p>
+                </div>
+                <button class="footer-top" id="backTop">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+                    回到顶部
+                </button>
+            </div>
+            <p class="footer-copy">© 2026 夏日森林摄影志 · 纯 HTML / CSS / JS（ES Module）· 无任何框架</p>
+        </div>
+    </footer>
+
+    <!-- 关于页入口模块（原生 ES Module） -->
+    <script type="module" src="/js/pages/about.js"></script>
+    <script>
+        /* 页脚"回到顶部" */
+        document.getElementById('backTop')?.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
